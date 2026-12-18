@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Trivia — вікторини з усього світу</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header>
+    <nav aria-label="Головне меню">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#trivia">Trivia</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#scores">Scores</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home">
+      <h1>World Trivia</h1>
+      <p>Ласкаво просимо до World Trivia — вікторин для всіх, хто любить дізнаватися нове! Перевіряйте свої знання з географії, історії, науки та культури, змагайтеся з гравцями з усього світу та піднімайтеся в таблиці лідерів.</p>
+    </section>
+
+    <section id="trivia">
+      <h2>Trivia</h2>
+      <div class="trivia-item">
+        <img src="img/globe.svg" alt="Земна куля з континентами">
+        <div>
+          <h3>Geography</h3>
+          <p>Яка річка найдовша у світі? Скільки країн у Європі? Перевірте, наскільки добре ви знаєте нашу планету.</p>
+        </div>
+      </div>
+      <div class="trivia-item">
+        <img src="img/history.svg" alt="Стос книжок з історії">
+        <div>
+          <h3>History</h3>
+          <p>Від давніх цивілізацій до сучасності: питання про події, які змінили хід історії.</p>
+        </div>
+      </div>
+      <div class="trivia-item">
+        <img src="img/science.svg" alt="Золотий кубок переможця">
+        <div>
+          <h3>Science</h3>
+          <p>Фізика, хімія, біологія й астрономія. Подивимось, хто з вас справжній науковець!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories">
+      <h2>Categories</h2>
+      <ul class="category-list">
+        <li><a href="#trivia">Geography</a></li>
+        <li><a href="#trivia">History</a></li>
+        <li><a href="#trivia">Science</a></li>
+        <li><a href="#trivia">Sports</a></li>
+        <li><a href="#trivia">Movies</a></li>
+        <li><a href="#trivia">Music</a></li>
+      </ul>
+    </section>
+
+    <section id="scores">
+      <h2>Scores</h2>
+      <table>
+        <caption class="sr-only">Таблиця найкращих результатів гравців</caption>
+        <thead>
+          <tr>
+            <th scope="col">Rank</th>
+            <th scope="col">Name</th>
+            <th scope="col">Score</th>
+            <th scope="col">Country</th>
+            <th scope="col">Category</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Olena K.</td><td>980</td><td>Ukraine</td><td>History</td><td>2026-12-10</td></tr>
+          <tr><td>2</td><td>James W.</td><td>945</td><td>United Kingdom</td><td>Geography</td><td>2026-12-12</td></tr>
+          <tr><td>3</td><td>Marta S.</td><td>920</td><td>Poland</td><td>Science</td><td>2026-12-08</td></tr>
+          <tr><td>4</td><td>Kenji T.</td><td>905</td><td>Japan</td><td>Music</td><td>2026-12-14</td></tr>
+          <tr><td>5</td><td>Lucas M.</td><td>880</td><td>Brazil</td><td>Sports</td><td>2026-12-05</td></tr>
+          <tr><td>6</td><td>Anna L.</td><td>860</td><td>Germany</td><td>Movies</td><td>2026-12-16</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="subscribe">
+      <h2>Subscribe</h2>
+      <p>Щодня о 9:00 ми надсилаємо нову головоломку. Підпишіться, щоб не пропустити!</p>
+      <button type="button" class="subscribe-button" aria-label="Підписатися на Puzzle of the Day">Puzzle of the Day</button>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Маєте питання чи пропозиції? Напишіть нам — ми відповідаємо протягом доби.</p>
+      <form action="#" method="post">
+        <label for="name">Ім’я</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Повідомлення</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Надіслати</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 World Trivia. Усі права захищено.</p>
+  </footer>
+</body>
+</html>
